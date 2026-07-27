@@ -1,0 +1,96 @@
+{
+  "schema_version": "1.0.0",
+  "license": "CC0-1.0",
+  "synthetic": true,
+  "scientific_use": "software mechanics only",
+  "studies": [
+    {
+      "study_id": "NCB-001",
+      "composition": "TiO2",
+      "coating": "PVP",
+      "cell_line": "A549",
+      "assay": "Alamar Blue viability",
+      "hydrodynamic_size_nm": 148,
+      "effective_density_kg_m3": 1540,
+      "liquid_height_mm": 3.1,
+      "label": "direct"
+    },
+    {
+      "study_id": "NCB-002",
+      "composition": "TiO2",
+      "coating": "PVP",
+      "cell_line": "A549",
+      "assay": "Alamar Blue viability",
+      "hydrodynamic_size_nm": null,
+      "effective_density_kg_m3": null,
+      "liquid_height_mm": 3.1,
+      "label": "unresolved"
+    },
+    {
+      "study_id": "NCB-003",
+      "composition": "TiO2",
+      "coating": "PVP",
+      "cell_line": "THP-1",
+      "assay": "Alamar Blue viability",
+      "hydrodynamic_size_nm": 139,
+      "effective_density_kg_m3": 1500,
+      "liquid_height_mm": 3.1,
+      "label": "incompatible"
+    },
+    {
+      "study_id": "NCB-004",
+      "composition": "ZnO",
+      "coating": "PVP",
+      "cell_line": "A549",
+      "assay": "Alamar Blue viability",
+      "hydrodynamic_size_nm": 151,
+      "effective_density_kg_m3": 1770,
+      "liquid_height_mm": 3.1,
+      "label": "incompatible"
+    },
+    {
+      "study_id": "NCB-005",
+      "composition": "TiO2",
+      "coating": "PVP",
+      "cell_line": "A549",
+      "assay": "Alamar Blue viability",
+      "hydrodynamic_size_nm": 132,
+      "effective_density_kg_m3": 1470,
+      "liquid_height_mm": 1.04,
+      "label": "translated"
+    },
+    {
+      "study_id": "NCB-006",
+      "composition": "TiO2",
+      "coating": "PVP",
+      "cell_line": "A549",
+      "assay": "LDH release",
+      "hydrodynamic_size_nm": 144,
+      "effective_density_kg_m3": 1520,
+      "liquid_height_mm": 3.1,
+      "label": "incompatible"
+    },
+    {
+      "study_id": "NCB-007",
+      "composition": "TiO2",
+      "coating": "PVP",
+      "cell_line": "A549",
+      "assay": "Alamar Blue viability",
+      "hydrodynamic_size_nm": "conflicting",
+      "effective_density_kg_m3": 1490,
+      "liquid_height_mm": 3.1,
+      "label": "unresolved"
+    },
+    {
+      "study_id": "NCB-008",
+      "composition": "TiO2",
+      "coating": "uncoated",
+      "cell_line": "A549",
+      "assay": "Alamar Blue viability",
+      "hydrodynamic_size_nm": 141,
+      "effective_density_kg_m3": 1500,
+      "liquid_height_mm": 3.1,
+      "label": "incompatible"
+    }
+  ]
+}

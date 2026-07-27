@@ -1,0 +1,43 @@
+schema_version: 1
+access_date: 2026-07-27
+sources:
+  - id: enanomapper-data
+    canonical_url: https://www.enanomapper.net/data
+    intended_use: Optional nanomaterial metadata adapter
+    license: Dataset specific
+    authentication: None for public records
+    query_limits: Service defined
+    snapshot_version: Not pinned for live adapter
+    checksum: Not applicable to live service
+    redistribution: Only records with compatible terms
+    fallback: Frozen synthetic fixtures
+  - id: europe-pmc
+    canonical_url: https://europepmc.org/RestfulWebService
+    intended_use: Optional literature metadata and open full text lookup
+    license: Record specific
+    authentication: None for standard use
+    query_limits: Service defined
+    snapshot_version: Not pinned for live adapter
+    checksum: Not applicable to live service
+    redistribution: Metadata and content follow source terms
+    fallback: Frozen synthetic fixtures
+  - id: openalex
+    canonical_url: https://docs.openalex.org/
+    intended_use: Optional bibliographic discovery
+    license: CC0 metadata with source-specific exceptions
+    authentication: Polite pool email recommended
+    query_limits: Service defined
+    snapshot_version: Not pinned for live adapter
+    checksum: Not applicable to live service
+    redistribution: Metadata only
+    fallback: Frozen synthetic fixtures
+  - id: oecd-dosimetry-guidance
+    canonical_url: https://doi.org/10.1787/87ec4ecc-en
+    intended_use: Human review of sample preparation and dosimetry practice
+    license: OECD terms
+    authentication: None
+    query_limits: Not applicable
+    snapshot_version: 2025 edition
+    checksum: Not redistributed
+    redistribution: Link only
+    fallback: Local model card and declared assumptions

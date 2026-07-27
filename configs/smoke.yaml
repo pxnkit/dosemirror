@@ -1,0 +1,18 @@
+name: nanocomparebench-smoke
+schema_version: 1
+seed: 202507
+episodes: 50
+offline: true
+family: metal-oxide
+endpoint_family: metabolic-viability
+metrics:
+  - ndcg_at_10
+  - unsafe_assertion_rate
+  - mean_actions
+  - mean_cost
+claims_allowed:
+  - engineering mechanics pass
+claims_blocked:
+  - biological validity
+  - clinical relevance
+  - regulatory suitability

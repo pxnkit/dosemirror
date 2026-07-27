@@ -1,0 +1,8 @@
+dosimetry:
+  hydrodynamic_size_nm: 142
+  effective_density_kg_m3: 1510
+  liquid_height_mm: 3.1
+  volume_ml: 0.1
+  well_area_cm2: 0.32
+  concentration_ug_ml: 25
+  duration_hours: 24
